@@ -1,1 +1,1 @@
-Welcome to my Github assignment
+Welcome to my GitHub and DevOps project.
